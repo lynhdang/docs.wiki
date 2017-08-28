@@ -1,3 +1,4 @@
+## Use pure components as possible
 ## Avoid Nested state
 --> Because issue of reference equality checking for whether the state is changed.
 ## Using Immutable
